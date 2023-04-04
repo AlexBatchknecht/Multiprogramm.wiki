@@ -13,3 +13,19 @@ Wenn ihr Multiprogramm.bat öffnet habt ihr 7 Möglichkeiten etwas zu tun:
 7. Multiprogramm schließen
 
 Viel Spaß beim Installieren von Multiprogramm, es werden Updates folgen!
+
+Welcome to the Multiprogramm!
+
+Here I will introduce you to multi program.
+
+Multiprogram.bat - is the main program and also the homepage.
+If you open multiprogram.bat you have 7 ways to do something:
+1. Files Manager-Contains 5 files options such as number scanner, word scanners, etc. Very useful programs
+2. Playing games - contains 6 games such as Hangman or numerical rates and also a link to my first 6 small games that I have programmed.
+3. Telling jokes - contains 3 funny types that you can listen to: normal jokes, jokes and black humor, please note with the black humor that it is about insulting or racist joke.
+4. Fun facts-Here you have 4 fun facts such as nature, general or universe, are very useful fun facts
+5. Secret - is password -protected, somewhere here a password is saved, you just have to find it (;
+6. About the developer - here is something about me (VBScript)
+7. Close multi program
+
+Have fun installing Multprogramm, updates will follow!
